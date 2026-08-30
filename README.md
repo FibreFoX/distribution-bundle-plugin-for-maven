@@ -1,3 +1,5 @@
+
+
 [![Travis Build Status](https://travis-ci.org/FibreFoX/distribution-bundle-plugin-for-maven.svg?branch=master)](https://travis-ci.org/FibreFoX/distribution-bundle-plugin-for-maven)
 [![AppVeyor Build status](https://ci.appveyor.com/api/projects/status/2f2tcy40htaws9p0/branch/master?svg=true)](https://ci.appveyor.com/project/FibreFoX/distribution-bundle-plugin-for-maven/branch/master)
 
@@ -29,7 +31,7 @@ To be one of the first beta-testers, just add the first available snapshot-versi
 <pluginRepositories>
     <pluginRepository>
         <id>oss-sonatype-snapshots</id>
-        <url>https://oss.sonatype.org/content/groups/public/</url>
+        <url>https://oss.sonatype.org/content/repositories/snapshots</url>
         <snapshots>
             <enabled>true</enabled>
         </snapshots>
